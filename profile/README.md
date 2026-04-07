@@ -28,6 +28,6 @@ orchestration; efficient memory operations.
 ## Joining the Lab
 
 If you are excited about systems research at the intersection of HPC and AI, we'd love to hear from you.
-We also advise the NTU Student Cluster Competition team. This is an undergraduate-only competition—if you’re interested in participating, please feel free to reach out.
+We also advise the [NTU Student Cluster Competition team](https://ntuhpc.org). This is an undergraduate-only competition—if you’re interested in participating, please feel free to reach out.
 
 - PI: [Chen Wang](https://wangchen.io)
