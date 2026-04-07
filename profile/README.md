@@ -27,9 +27,7 @@ orchestration; efficient memory operations.
 
 ## Joining the Lab
 
-We are actively recruiting PhD students, research assistants, and interns
-at Nanyang Technological University, Singapore. If you are excited about
-systems research at the intersection of HPC and AI, we'd love to hear from you.
+If you are excited about systems research at the intersection of HPC and AI, we'd love to hear from you.
+We also advise the NTU Student Cluster Competition team. This is an undergraduate-only competition—if you’re interested in participating, please feel free to reach out.
 
-- Website: [psl.ntu.edu.sg](https://github.com/psl-ntu)
 - PI: [Chen Wang](https://wangchen.io)
