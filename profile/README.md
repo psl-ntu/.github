@@ -10,6 +10,6 @@ and AI — spanning high-performance I/O, parallel file sytems, GPU kernel optim
 ![GPU Optimization](https://img.shields.io/badge/GPU%20Optimization-purple)
 ![Agentic AI Systems](https://img.shields.io/badge/Agentic%20AI-orange)
 
----
+PI: [Chen Wang](https://wangchen.io)
 
 👉 **[Click here to visit our website](https://psl-ntu.github.io)**
